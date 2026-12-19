@@ -1,0 +1,6 @@
+{
+  "name": "AirMotion",
+  "description": "System-wide hands-free phone control for Honor X6c using front-camera hand, head, and shoulder gestures via MediaPipe and Accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
